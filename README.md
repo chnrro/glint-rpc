@@ -126,7 +126,7 @@ guide](https://v2.tauri.app/start/prerequisites/) for exact package
 names per OS).
 
 ```bash
-git clone https://github.com/chnrros/glint-rpc.git
+git clone https://github.com/chnrro/glint-rpc.git
 cd glint-rpc
 npm install
 npm run tauri dev    # run it locally

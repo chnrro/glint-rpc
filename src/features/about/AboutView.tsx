@@ -2,7 +2,7 @@ import { openUrl } from "@tauri-apps/plugin-opener";
 import { SectionCard } from "../../components/SectionCard";
 import pkg from "../../../package.json";
 
-const GITHUB_URL = "https://github.com/chnrros/glint-rpc";
+const GITHUB_URL = "https://github.com/chnrro/glint-rpc";
 
 export function AboutView() {
   return (
